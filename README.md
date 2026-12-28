@@ -11,7 +11,7 @@
 <a href="https://github.com/hammadbaloch-9"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile;Building+ideas+into+digital+experiences;Exploring+modern+technologies;Always+learning.+Always+building." alt="Animated introduction" /></a>
 
 <p align="center">
-<a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/badge/GitHub-hammadbaloch--9-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub profile" /></a>&nbsp;
+<!-- <a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/badge/GitHub-hammadbaloch--9-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub profile" /></a>&nbsp; -->
 <a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=555555" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:hammadbaloch3452@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email" /></a>
 </p>
@@ -41,7 +41,7 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 <div align="center">
 <a href="https://github.com/hammadbaloch-9?tab=followers"><img src="https://img.shields.io/github/followers/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=39ff88&labelColor=07150d" alt="GitHub followers" /></a>&nbsp;
-<!-- <a href="https://github.com/hammadbaloch-9?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhammadbaloch-9&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=39ff88&labelColor=07150d" alt="Public repositories" /></a>&nbsp; -->
+<a href="https://github.com/hammadbaloch-9?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhammadbaloch-9&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=39ff88&labelColor=07150d" alt="Public repositories" /></a>&nbsp;
 <a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/github/stars/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=39ff88&labelColor=07150d" alt="GitHub stars" /></a>&nbsp;
 <img src="https://hits.sh/github.com/hammadbaloch-9.svg?style=for-the-badge&label=PROFILE+VIEWS&color=39ff88&labelColor=07150d&logo=eye&extraCount=3" alt="Profile views" />
 </div>
@@ -60,8 +60,8 @@ I'm interested in software development across the frontend, backend, cloud, and 
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs&theme=dark" alt="HTML, CSS, Bootstrap, React and Next.js" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" />
 </p>
 
 ### Backend & APIs
