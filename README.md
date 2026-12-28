@@ -20,7 +20,7 @@
 
 ---
 
-## ◈ ❬ 👨‍💻 𝐀𝐁𝐎𝐔𝐓 𝐌𝐄 ❭
+## ◈ ❬  𝐀𝐁𝐎𝐔𝐓 𝐌𝐄 ❭
 
 Hi, I'm **Hammad Baloch** — a developer who enjoys exploring technology, solving problems, and building useful digital experiences.
 
