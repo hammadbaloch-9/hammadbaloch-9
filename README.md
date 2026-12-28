@@ -41,7 +41,7 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 <div align="center">
 <a href="https://github.com/hammadbaloch-9?tab=followers"><img src="https://img.shields.io/github/followers/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=39ff88&labelColor=07150d" alt="GitHub followers" /></a>&nbsp;
-<a href="https://github.com/hammadbaloch-9?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhammadbaloch-9&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=39ff88&labelColor=07150d" alt="Public repositories" /></a>&nbsp;
+<!-- <a href="https://github.com/hammadbaloch-9?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhammadbaloch-9&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=39ff88&labelColor=07150d" alt="Public repositories" /></a>&nbsp; -->
 <a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/github/stars/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=39ff88&labelColor=07150d" alt="GitHub stars" /></a>&nbsp;
 <img src="https://hits.sh/github.com/hammadbaloch-9.svg?style=for-the-badge&label=PROFILE+VIEWS&color=39ff88&labelColor=07150d&logo=eye&extraCount=3" alt="Profile views" />
 </div>
