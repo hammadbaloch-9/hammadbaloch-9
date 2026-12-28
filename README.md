@@ -11,9 +11,8 @@
 <a href="https://github.com/hammadbaloch-9"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile;Building+ideas+into+digital+experiences;Exploring+modern+technologies;Always+learning.+Always+building." alt="Animated introduction" /></a>
 
 <p align="center">
-<!-- <a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/badge/GitHub-hammadbaloch--9-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub profile" /></a>&nbsp; -->
-<a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=555555" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:hammadbaloch3452@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=555555" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
+<a href="mailto:hammadbaloch3452@gmail.com" title="Email"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email" title="Email" /></a>
 </p>
 
 </div>
@@ -40,10 +39,10 @@ I'm interested in software development across the frontend, backend, cloud, and 
 ## ◈ ❬  𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐓 𝐀 𝐆𝐋𝐀𝐍𝐂𝐄 ❭
 
 <div align="center">
-<a href="https://github.com/hammadbaloch-9?tab=followers"><img src="https://img.shields.io/github/followers/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=39ff88&labelColor=07150d" alt="GitHub followers" /></a>&nbsp;
-<a href="https://github.com/hammadbaloch-9?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhammadbaloch-9&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=39ff88&labelColor=07150d" alt="Public repositories" /></a>&nbsp;
-<a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/github/stars/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=39ff88&labelColor=07150d" alt="GitHub stars" /></a>&nbsp;
-<img src="https://hits.sh/github.com/hammadbaloch-9.svg?style=for-the-badge&label=PROFILE+VIEWS&color=39ff88&labelColor=07150d&logo=eye&extraCount=3" alt="Profile views" />
+<a href="https://github.com/hammadbaloch-9?tab=followers" title="GitHub Followers"><img src="https://img.shields.io/github/followers/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=39ff88&labelColor=07150d" alt="GitHub followers" title="GitHub Followers" /></a>&nbsp;
+<a href="https://github.com/hammadbaloch-9?tab=repositories" title="Public Repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhammadbaloch-9&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=39ff88&labelColor=07150d" alt="Public repositories" title="Public Repositories" /></a>&nbsp;
+<a href="https://github.com/hammadbaloch-9" title="GitHub Stars"><img src="https://img.shields.io/github/stars/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=39ff88&labelColor=07150d" alt="GitHub stars" title="GitHub Stars" /></a>&nbsp;
+<img src="https://hits.sh/github.com/hammadbaloch-9.svg?style=for-the-badge&label=PROFILE+VIEWS&color=39ff88&labelColor=07150d&logo=eye&extraCount=3" alt="Profile views" title="Profile Views" />
 </div>
 
 ---
@@ -52,50 +51,76 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 ### ▸  `PROGRAMMING LANGUAGES`
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts&theme=dark" alt="C, C++, JavaScript and TypeScript" />
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" width="48" height="48" alt="C" title="C" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48" height="48" alt="C++" title="C++" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" />
 </p>
 
 ### ▸  `FRONTEND DEVELOPMENT`
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs&theme=dark" alt="HTML, CSS, Bootstrap, React and Next.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5" title="HTML5" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3" title="CSS3" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" height="48" alt="Bootstrap" title="Bootstrap" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" title="React" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />&nbsp;
   <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="44" height="44" alt="React Router" title="React Router" />&nbsp;
   <img src="https://cdn.simpleicons.org/reacthookform/EC5990" width="44" height="44" alt="React Hook Form" title="React Hook Form" />
 </p>
 
 ### ▸  `BACKEND & APIS`
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js, Express and FastAPI" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" title="Node.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="Express.js" title="Express.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48" alt="FastAPI" title="FastAPI" />&nbsp;
   <img src="https://cdn.simpleicons.org/socketdotio/FFFFFF" width="44" height="44" alt="Socket.io" title="Socket.io" />&nbsp;
   <img src="https://cdn.simpleicons.org/web3dotjs/F16822" width="44" height="44" alt="Web3.js" title="Web3.js" />
 </p>
 
 ### ▸  `MOBILE DEVELOPMENT`
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="Flutter" title="Flutter" />&nbsp;
   <img src="https://cdn.simpleicons.org/react/61DAFB" width="44" height="44" alt="React Native" title="React Native" />
 </p>
 
 ### ▸  `DATABASES & BACKEND SERVICES`
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase,supabase&theme=dark" alt="MySQL, MongoDB, SQLite, Firebase and Supabase" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" title="MySQL" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="MongoDB" title="MongoDB" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" height="48" alt="SQLite" title="SQLite" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" height="48" alt="Firebase" title="Firebase" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" title="Supabase" />
 </p>
 
 ### ▸ `CLOUD, HOSTING & INFRASTRUCTURE`
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,netlify,vercel&theme=dark" alt="AWS, Google Cloud, Azure, Netlify and Vercel" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="AWS" title="AWS" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="48" height="48" alt="Google Cloud" title="Google Cloud" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" height="48" alt="Microsoft Azure" title="Microsoft Azure" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=netlify&theme=dark" width="48" height="48" alt="Netlify" title="Netlify" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="Vercel" title="Vercel" />&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" width="44" height="44" alt="Render" title="Render" />
 </p>
 
 ### ▸ `AI, MACHINE LEARNING & DATA`
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow and scikit-learn" title="PyTorch, TensorFlow and scikit-learn" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48" height="48" alt="PyTorch" title="PyTorch" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" height="48" alt="TensorFlow" title="TensorFlow" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="48" height="48" alt="scikit-learn" title="scikit-learn" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />&nbsp;
   <img src="https://cdn.simpleicons.org/nvidia/76B900" width="44" height="44" alt="NVIDIA" title="NVIDIA" />
 </p>
 
 ### ▸ `DEVOPS, TESTING & DEVELOPER TOOLS`
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,jenkins,postman,sentry,notion&theme=dark" alt="Git, GitHub, GitLab, GitHub Actions, Jenkins, Postman, Sentry and Notion" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" title="Git" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" title="GitHub" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=gitlab&theme=dark" width="48" height="48" alt="GitLab" title="GitLab" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="48" height="48" alt="Jenkins" title="Jenkins" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" title="Postman" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sentry&theme=dark" width="48" height="48" alt="Sentry" title="Sentry" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=notion&theme=dark" width="48" height="48" alt="Notion" title="Notion" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="44" height="44" alt="Apache" title="Apache" />&nbsp;
   <img src="https://cdn.simpleicons.org/apacheant/A81C7D" width="44" height="44" alt="Apache Ant" title="Apache Ant" />&nbsp;
   <img src="https://cdn.simpleicons.org/mocha/8D6748" width="44" height="44" alt="Mocha" title="Mocha" />&nbsp;
@@ -108,7 +133,9 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 ### ▸ `DESIGN & CREATIVE TOOLS`
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop and Illustrator" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma" title="Figma" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=ps&theme=dark" width="48" height="48" alt="Adobe Photoshop" title="Adobe Photoshop" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=ai&theme=dark" width="48" height="48" alt="Adobe Illustrator" title="Adobe Illustrator" />&nbsp;
   <img src="https://cdn.simpleicons.org/framer/0055FF" width="44" height="44" alt="Framer" title="Framer" />&nbsp;
   <img src="https://api.iconify.design/logos/adobe-lightroom.svg" width="44" height="44" alt="Adobe Lightroom" title="Adobe Lightroom" />&nbsp;
   <img src="https://api.iconify.design/simple-icons/affinitydesigner.svg?color=%231B72BE" width="44" height="44" alt="Affinity Designer" title="Affinity Designer" />&nbsp;
@@ -181,9 +208,9 @@ Explore my public repositories, experiments, and development work.
 I'm always happy to connect with fellow developers, exchange ideas, and explore opportunities.
 
 <p align="center">
-<a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub icon — Follow Hammad" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=555555" alt="LinkedIn icon — Connect with Hammad" /></a>&nbsp;
-<a href="mailto:hammadbaloch3452@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Gmail icon — Contact Hammad" /></a>
+<a href="https://github.com/hammadbaloch-9" title="GitHub"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub icon — Follow Hammad" title="GitHub" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=555555" alt="LinkedIn icon — Connect with Hammad" title="LinkedIn" /></a>&nbsp;
+<a href="mailto:hammadbaloch3452@gmail.com" title="Email"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Gmail icon — Contact Hammad" title="Email" /></a>
 </p>
 
 <br />
