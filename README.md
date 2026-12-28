@@ -102,14 +102,14 @@ Area	What I'm exploring
 🎨 UI/UX	Clean interfaces and better user experiences
 ◈ Connect With Me
 <div align="center">I'm always happy to connect with fellow developers, exchange ideas, and explore opportunities.
+<a href="https://github.com/hammadbaloch-9">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub icon — Follow Hammad" />
+</a>
 <a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn icon — Connect with Hammad" />
 </a>
 <a href="mailto:hammadbaloch3452@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" />
-</a>
-<a href="https://github.com/hammadbaloch-9">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail icon — Contact Hammad" />
 </a>
 
 
