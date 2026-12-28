@@ -88,7 +88,7 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 ### ▸ `AI, MACHINE LEARNING & DATA`
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow and scikit-learn" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow and scikit-learn" title="PyTorch, TensorFlow and scikit-learn" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />&nbsp;
   <img src="https://cdn.simpleicons.org/nvidia/76B900" width="44" height="44" alt="NVIDIA" title="NVIDIA" />
 </p>
