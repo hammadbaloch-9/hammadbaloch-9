@@ -11,7 +11,7 @@
 <a href="https://github.com/hammadbaloch-9"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile;Building+ideas+into+digital+experiences;Exploring+modern+technologies;Always+learning.+Always+building." alt="Animated introduction" /></a>
 
 <p align="center">
-<a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/badge/GitHub-hammadbaloch--9-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub profile" /></a>&nbsp;
+<!-- <a href="https://github.com/hammadbaloch-9"><img src="https://img.shields.io/badge/GitHub-hammadbaloch--9-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub profile" /></a>&nbsp; -->
 <a href="https://www.linkedin.com/in/hammad-qadeer-6770a83a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=555555" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:hammadbaloch3452@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email" /></a>
 </p>
@@ -26,18 +26,18 @@ Hi, I'm **Hammad Baloch** — a developer who enjoys exploring technology, solvi
 
 I'm interested in software development across the frontend, backend, cloud, and AI ecosystems. I enjoy learning new tools, experimenting with ideas, and improving my skills through practical projects.
 
-- 💻 Interested in software and web development
-- 🌐 Exploring modern frontend and backend technologies
-- ☁️ Learning about cloud platforms and deployment
-- 🤖 Interested in AI, machine learning, and data science
-- 🎨 Appreciate thoughtful UI/UX and clean design
-- 🚀 Focused on continuous learning and building
+- Interested in software and web development
+- Exploring modern frontend and backend technologies
+- Learning about cloud platforms and deployment
+- Interested in AI, machine learning, and data science
+- Appreciate thoughtful UI/UX and clean design
+- Focused on continuous learning and building
 
 > **Mindset:** Learn continuously. Build thoughtfully. Improve every day.
 
 ---
 
-## ◈ ❬ ⚡ 𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐓 𝐀 𝐆𝐋𝐀𝐍𝐂𝐄 ❭
+## ◈ ❬  𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐓 𝐀 𝐆𝐋𝐀𝐍𝐂𝐄 ❭
 
 <div align="center">
 <a href="https://github.com/hammadbaloch-9?tab=followers"><img src="https://img.shields.io/github/followers/hammadbaloch-9?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=39ff88&labelColor=07150d" alt="GitHub followers" /></a>&nbsp;
@@ -48,52 +48,52 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 ---
 
-## ◈ ❬ 🛠️ 𝐓𝐄𝐂𝐇𝐍𝐎𝐋𝐎𝐆𝐘 𝐒𝐓𝐀𝐂𝐊 ❭
+## ◈ ❬  𝐓𝐄𝐂𝐇𝐍𝐎𝐋𝐎𝐆𝐘 𝐒𝐓𝐀𝐂𝐊 ❭
 
-### ▸ 💻 `PROGRAMMING LANGUAGES`
+### ▸  `PROGRAMMING LANGUAGES`
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,js,ts&theme=dark" alt="C, C++, JavaScript and TypeScript" />
 </p>
 
-### ▸ 🌐 `FRONTEND DEVELOPMENT`
+### ▸  `FRONTEND DEVELOPMENT`
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs&theme=dark" alt="HTML, CSS, Bootstrap, React and Next.js" />&nbsp;
   <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="44" height="44" alt="React Router" title="React Router" />&nbsp;
   <img src="https://cdn.simpleicons.org/reacthookform/EC5990" width="44" height="44" alt="React Hook Form" title="React Hook Form" />
 </p>
 
-### ▸ ⚙️ `BACKEND & APIS`
+### ▸  `BACKEND & APIS`
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js, Express and FastAPI" />&nbsp;
   <img src="https://cdn.simpleicons.org/socketdotio/FFFFFF" width="44" height="44" alt="Socket.io" title="Socket.io" />&nbsp;
   <img src="https://cdn.simpleicons.org/web3dotjs/F16822" width="44" height="44" alt="Web3.js" title="Web3.js" />
 </p>
 
-### ▸ 📱 `MOBILE DEVELOPMENT`
+### ▸  `MOBILE DEVELOPMENT`
 <p>
   <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" />&nbsp;
   <img src="https://cdn.simpleicons.org/react/61DAFB" width="44" height="44" alt="React Native" title="React Native" />
 </p>
 
-### ▸ 🗄️ `DATABASES & BACKEND SERVICES`
+### ▸  `DATABASES & BACKEND SERVICES`
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase,supabase&theme=dark" alt="MySQL, MongoDB, SQLite, Firebase and Supabase" />
 </p>
 
-### ▸ ☁️ `CLOUD, HOSTING & INFRASTRUCTURE`
+### ▸ `CLOUD, HOSTING & INFRASTRUCTURE`
 <p>
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure,netlify,vercel&theme=dark" alt="AWS, Google Cloud, Azure, Netlify and Vercel" />&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" width="44" height="44" alt="Render" title="Render" />
 </p>
 
-### ▸ 🤖 `AI, MACHINE LEARNING & DATA`
+### ▸ `AI, MACHINE LEARNING & DATA`
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow and scikit-learn" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />&nbsp;
   <img src="https://cdn.simpleicons.org/nvidia/76B900" width="44" height="44" alt="NVIDIA" title="NVIDIA" />
 </p>
 
-### ▸ 🔧 `DEVOPS, TESTING & DEVELOPER TOOLS`
+### ▸ `DEVOPS, TESTING & DEVELOPER TOOLS`
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,jenkins,postman,sentry,notion&theme=dark" alt="Git, GitHub, GitLab, GitHub Actions, Jenkins, Postman, Sentry and Notion" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="44" height="44" alt="Apache" title="Apache" />&nbsp;
@@ -106,7 +106,7 @@ I'm interested in software development across the frontend, backend, cloud, and 
   <img src="https://cdn.simpleicons.org/mercurial/999999" width="44" height="44" alt="Mercurial" title="Mercurial" />
 </p>
 
-### ▸ 🎨 `DESIGN & CREATIVE TOOLS`
+### ▸ `DESIGN & CREATIVE TOOLS`
 <p>
   <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop and Illustrator" />&nbsp;
   <img src="https://cdn.simpleicons.org/framer/0055FF" width="44" height="44" alt="Framer" title="Framer" />&nbsp;
@@ -117,7 +117,7 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 ---
 
-## ◈ ❬ 📊 𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐍𝐀𝐋𝐘𝐓𝐈𝐂𝐒 ❭
+## ◈ ❬  𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐍𝐀𝐋𝐘𝐓𝐈𝐂𝐒 ❭
 
 <div align="center">
 
@@ -136,7 +136,7 @@ I'm interested in software development across the frontend, backend, cloud, and 
 
 ---
 
-## ◈ ❬ 🚀 𝐅𝐄𝐀𝐓𝐔𝐑𝐄𝐃 𝐑𝐄𝐏𝐎𝐒𝐈𝐓𝐎𝐑𝐈𝐄𝐒 ❭
+## ◈ ❬  𝐅𝐄𝐀𝐓𝐔𝐑𝐄𝐃 𝐑𝐄𝐏𝐎𝐒𝐈𝐓𝐎𝐑𝐈𝐄𝐒 ❭
 
 Explore my public repositories, experiments, and development work.
 
@@ -146,7 +146,7 @@ Explore my public repositories, experiments, and development work.
 
 ---
 
-## ◈ ❬ 🏆 𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐂𝐇𝐈𝐄𝐕𝐄𝐌𝐄𝐍𝐓𝐒 ❭
+## ◈ ❬ 𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐂𝐇𝐈𝐄𝐕𝐄𝐌𝐄𝐍𝐓𝐒 ❭
 
 <div align="center">
 <img width="100%" src="https://github-trophies.vercel.app/?username=hammadbaloch-9&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" alt="GitHub profile trophies" />
@@ -154,7 +154,7 @@ Explore my public repositories, experiments, and development work.
 
 ---
 
-## ◈ ❬ 💬 𝐑𝐀𝐍𝐃𝐎𝐌 𝐃𝐄𝐕 𝐐𝐔𝐎𝐓𝐄 ❭
+## ◈ ❬  𝐑𝐀𝐍𝐃𝐎𝐌 𝐃𝐄𝐕 𝐐𝐔𝐎𝐓𝐄 ❭
 
 <div align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random developer quote" />
@@ -162,19 +162,19 @@ Explore my public repositories, experiments, and development work.
 
 ---
 
-## ◈ ❬ 🎯 𝐂𝐔𝐑𝐑𝐄𝐍𝐓 𝐅𝐎𝐂𝐔𝐒 ❭
+## ◈ ❬  𝐂𝐔𝐑𝐑𝐄𝐍𝐓 𝐅𝐎𝐂𝐔𝐒 ❭
 
 | Area | What I'm exploring |
 | :--- | :--- |
-| 🌐 Web Development | Modern web technologies and applications |
-| ⚙️ Backend Engineering | APIs and server-side development |
-| ☁️ Cloud | Cloud platforms, hosting, and deployment |
-| 🤖 AI & Machine Learning | Data science and intelligent applications |
-| 🎨 UI/UX | Clean interfaces and better user experiences |
+|  Web Development | Modern web technologies and applications |
+|  Backend Engineering | APIs and server-side development |
+|  Cloud | Cloud platforms, hosting, and deployment |
+|  AI & Machine Learning | Data science and intelligent applications |
+|  UI/UX | Clean interfaces and better user experiences |
 
 ---
 
-## ◈ ❬ 🤝 𝐂𝐎𝐍𝐍𝐄𝐂𝐓 𝐖𝐈𝐓𝐇 𝐌𝐄 ❭
+## ◈ ❬  𝐂𝐎𝐍𝐍𝐄𝐂𝐓 𝐖𝐈𝐓𝐇 𝐌𝐄 ❭
 
 <div align="center">
 
